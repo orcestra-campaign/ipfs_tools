@@ -8,6 +8,12 @@
   meta:
     tags:
     - orcestra
+- cid: bafybeibpr5ce6g2ktcdsjkgpwey7oh64oifqnf3l5ezrxevpu4tl2gf6bq
+  name: Stereographic retrieved cloud geometry from specMACS
+  meta:
+    prev: bafybeieuwgibicmq3wkewlhdpvyqan32aiepktum27dsh4gx5kehxc2jsm
+    tags:
+    - orcestra
 - cid: bafybeiewqjllj2nbeop3vzwev5t2qhueyulvct2acdig4hkcvechnlkhkq
   name: WALES L1 on a common altitude
   meta:
